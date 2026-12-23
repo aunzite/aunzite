@@ -1,4 +1,7 @@
-<img src="banner.svg" width="100%" alt="Aun Ali, Computing student at Queen's University, looking for a software internship for summer 2027">
+<picture>
+  <source media="(prefers-reduced-motion: reduce)" srcset="glass-still.png">
+  <img src="glass.webp" width="100%" alt="Aun Ali. Computing student at Queen's, looking for a software internship for summer 2027">
+</picture>
 
 I'm in second year at Queen's, in the software design stream. I also work at the university's IT service desk, where I help people get back into locked accounts and fix whatever Windows or the Wi-Fi did that day.
 
